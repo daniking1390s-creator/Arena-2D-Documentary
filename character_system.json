@@ -1,0 +1,39 @@
+{
+  "visual_language": {
+    "medium": "original 2D illustrated cartoon",
+    "outline": "consistent dark charcoal/black outlines",
+    "shading": "flat colors with restrained soft shading",
+    "proportions": "stylized but readable and plausible",
+    "avoid": [
+      "3D render",
+      "photorealism",
+      "chibi",
+      "copyrighted character imitation"
+    ]
+  },
+  "model_sheet_required": [
+    "front",
+    "three_quarter",
+    "side",
+    "neutral_full_body",
+    "expression_sheet",
+    "action_poses"
+  ],
+  "expressions": [
+    "neutral",
+    "happy",
+    "worried",
+    "angry",
+    "surprised"
+  ],
+  "age_variants": [
+    "only create stages required by the script"
+  ],
+  "continuity": [
+    "stable face identity",
+    "stable palette",
+    "tracked outfits",
+    "tracked props"
+  ],
+  "protagonist": "derive gender, age, and appearance from the supplied script; do not assume"
+}
